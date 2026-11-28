@@ -1,30 +1,9 @@
-# Mathematical Model of Hexa-Nizam
+# Tarihsel kamu sürümü
 
-We define six state variables:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-P(t) = Physical  
-B(t) = Biological  
-C(t) = Cognitive  
-T(t) = Temporal  
-S(t) = Spiritual  
-J(t) = Social (Justice)
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/models/hexa_model.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-## System Dynamics
-
-dP/dt = a1*P - b1*entropy  
-dB/dt = a2*B + f(P) - decay  
-dC/dt = a3*C + g(B) - noise  
-dT/dt = constant renewal cycle  
-dS/dt = a5*S + h(C) - deviation  
-dJ/dt = a6*J + k(S) - conflict  
-
-## Coupling Functions
-
-f(P): Physical → Biological  
-g(B): Biological → Cognitive  
-h(C): Cognitive → Spiritual  
-k(S): Spiritual → Social  
-
-## Interpretation
-Each layer is dynamically coupled, forming a nonlinear system.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

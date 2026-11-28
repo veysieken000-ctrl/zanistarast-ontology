@@ -1,0 +1,250 @@
+{
+  "schema": "zanistarast.archive-index.v1",
+  "repository": "veysieken000-ctrl/zanistarast-ontology",
+  "source_commit": "beaf83b6a87818727784a5088133e58dabd01a8f",
+  "created_on": "2026-11-28",
+  "classification": "PREVIOUS_PUBLIC_EDITION",
+  "classification_does_not_assert_falsity": true,
+  "source_files": [
+    {
+      "path": "GLOSSARY.md",
+      "git_blob": "76e34de365021c9bc03f89ab1d0eadc321455f21",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "0beaacb0a4c3d7c04884635babf9c43bc05f4fe8",
+      "mode": "100644"
+    },
+    {
+      "path": "Terminology/SOZLUK.MD",
+      "git_blob": "bd955ac9817152da6cae695af1e9196a8a668beb",
+      "mode": "100644"
+    },
+    {
+      "path": "ZANİSTARAST-NEDIR.md",
+      "git_blob": "2dba5f8d4ee246da11b6ca3b7d463b7362b95d5d",
+      "mode": "100644"
+    },
+    {
+      "path": "core/ontology.md",
+      "git_blob": "f85c462a9bc061a494ac27ae1cf9fe83de127473",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/BENCHMARKS.md",
+      "git_blob": "0d894398ade7515cf2108e9b8a0c0d901777813f",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/EVIDENCE.md",
+      "git_blob": "ff05ca396a9ab117938650b157523ac189b75515",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/KURUCU_KANONIK_EHAD_TEK_YEK_2026-10-16.md",
+      "git_blob": "312510036f6c6516468296019b9dff2e489e74a8",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/METRICS.md",
+      "git_blob": "f586cce1330b0d7106e53ea5454bac8c479e7a01",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/PUBLICATION.md",
+      "git_blob": "372779b5a0d446eb6cca3b13f2f50eec49e6aba9",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/REFERENCES.md",
+      "git_blob": "a83f6003f3d5ab0fea11ff5234ef733e3e60c217",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/diagram.md",
+      "git_blob": "bd2b8e3ced031666f7da66a01ab4e27f45000957",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/hexa-architecture.md",
+      "git_blob": "542cb6731ff535ec58794ca4da0f7d33cc920a6d",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/literature.md`",
+      "git_blob": "a0f8e14976ae6b0a07249f4ebc6083df587e6e50",
+      "mode": "100644"
+    },
+    {
+      "path": "manifesto.md",
+      "git_blob": "d5300759c0c3d1cacc09a0ed625171fb5f27de6a",
+      "mode": "100644"
+    },
+    {
+      "path": "models/hebun-math.md",
+      "git_blob": "e28af65b1bbf892f7c66d7b5966b84486c0141d7",
+      "mode": "100644"
+    },
+    {
+      "path": "models/hexa_model.md",
+      "git_blob": "0f5b32c7130ac549ec5920a38b26791173c72353",
+      "mode": "100644"
+    },
+    {
+      "path": "models/interaction.md",
+      "git_blob": "cf9af88ce5a536cd670867f48f67fe37acb2a0e5",
+      "mode": "100644"
+    },
+    {
+      "path": "models/knowledge.md",
+      "git_blob": "e2ffdca6f6ba7b06d44a7a7a34ea201ffabbd49b",
+      "mode": "100644"
+    },
+    {
+      "path": "models/mabun-ai.md",
+      "git_blob": "4a034bf6133ab96188558f90589d1f98d01fb259",
+      "mode": "100644"
+    },
+    {
+      "path": "models/mabun-system.md",
+      "git_blob": "96b3095fc7cfff4a18259594fa075a45eb20970f",
+      "mode": "100644"
+    },
+    {
+      "path": "models/mabun.md",
+      "git_blob": "ff10f12bbac087e9ecfe84fed22e7aa27d146550",
+      "mode": "100644"
+    },
+    {
+      "path": "models/potential.md",
+      "git_blob": "957c192681b7c5e3b77b7bd2bdbbac2efb57953a",
+      "mode": "100644"
+    },
+    {
+      "path": "models/rasterast-sistem.md",
+      "git_blob": "8ecf32c738b01a7da8c6069cd75cee1b1251ce34",
+      "mode": "100644"
+    },
+    {
+      "path": "models/rasterast.md",
+      "git_blob": "bc14511783f6bd13aec7f0a87d9c8adc309c8e90",
+      "mode": "100644"
+    },
+    {
+      "path": "models/theoretical-framework.md",
+      "git_blob": "e44aad930956d7f6df6bb1362abe2092dcbd405a",
+      "mode": "100644"
+    },
+    {
+      "path": "models/witnessing.md",
+      "git_blob": "93d791ca2d348ca9ef3ec32b4d729d709979feb2",
+      "mode": "100644"
+    },
+    {
+      "path": "notes/entropy.md",
+      "git_blob": "66675c1ec5a01f8b22a50bcae94b7dc1daeace02",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/STANDARD.md",
+      "git_blob": "cef25d2d26b9880338da289e42c8dae9c22cebfb",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/core-law.md",
+      "git_blob": "56378dcfc9f214a2e82d2f593d0f94626aa0b54f",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/hebun.md",
+      "git_blob": "2dde545319d26d246333eed071624780b1ab7ad9",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/index.md",
+      "git_blob": "b82487b4e0282ff474f56f8c96a23e987fec1aa8",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/mabun.md",
+      "git_blob": "acd17e3411e035a29f4c6a80b2498474eba30940",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/rasterast.md",
+      "git_blob": "4b96f9e8eeda9c71046cd14904e4a79a187fbb47",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/simulation.md",
+      "git_blob": "373148f51342a13605afde37e0047177b9ffb2e4",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/unified.md",
+      "git_blob": "a15473b3cb21785440f49a8e7cd73cd7037df6a3",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/zanabun.md",
+      "git_blob": "ee68095b8d87ba8a580492cfd4c98b86e0a0f21a",
+      "mode": "100644"
+    },
+    {
+      "path": "simulation/advanced_model.py",
+      "git_blob": "28e9316f4169acd160e553b372533b0bac701228",
+      "mode": "100644"
+    },
+    {
+      "path": "simulation/agent_model.py",
+      "git_blob": "16b56a7fef7dd6812fed61133d592c78c52c7b7a",
+      "mode": "100644"
+    },
+    {
+      "path": "simulation/basic_model.py",
+      "git_blob": "98c7832622e4685c4cb55093f7cfeb3e4b6670b3",
+      "mode": "100644"
+    },
+    {
+      "path": "simulation/visual_simulation.py",
+      "git_blob": "10a43e2178eb24a7c81794b89f4cc052c5b64dca",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/TEST_PROTOCOL.md",
+      "git_blob": "5fc83eb2d260be09bad4d7b354d2e606849880d3",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/expected_results.md",
+      "git_blob": "37bc9cd0dfb8e1ffd21e566c089a431c04593aab",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/lightweight_checks.py",
+      "git_blob": "3c4899b8efc0a0113135de0ba8a8baf18ee794fc",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/manual_cases.md",
+      "git_blob": "70b3fdb5dcb6f5cdde4eac50995e833844b2516f",
+      "mode": "100644"
+    },
+    {
+      "path": "tests/mini_tests.md",
+      "git_blob": "a17fc2102bfa1e297e413ce549ef61510c8050d0",
+      "mode": "100644"
+    },
+    {
+      "path": "theory/interdisciplinarity.md",
+      "git_blob": "b43bed60012a780be9e513a3084b1bc707c815b0",
+      "mode": "100644"
+    },
+    {
+      "path": "theory/system-theory.md",
+      "git_blob": "b6967561c78d63bbd2c77355facfa8caa12f5b20",
+      "mode": "100644"
+    }
+  ]
+}

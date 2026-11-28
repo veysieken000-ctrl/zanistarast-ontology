@@ -1,75 +1,9 @@
-# 🔹 Mabûn: Economic Circulation and Flow in Zanistarast Ontology
+# Tarihsel kamu sürümü
 
-## 1. Definition
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Mabûn represents **circulation and resource distribution**:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/models/mabun.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-\[
-Flow(R, t, x) = \text{Resource circulation over time and space}
-\]
-
-Where:
-
-- \(R\) = resource quantity  
-- \(t\) = time  
-- \(x\) = spatial location  
-
-> Circulation ensures dynamic balance, ethical distribution, and sustainability.
-
----
-
-## 2. Principles
-
-1. **Flow over Accumulation**  
-   - Resources should circulate according to societal and ecological needs  
-   - Prevents hoarding or exploitative accumulation
-
-2. **Equitable Distribution**  
-   - Each being receives according to fıtrat and contribution potential  
-   - Full balance is impossible; circulation approximates justice
-
-3. **Temporal-Spatial Allocation**  
-   - Resources are distributed based on production frequency, location, and need  
-   - Inspired by ecological flows and natural systems
-
-4. **Ethical and Moral Oversight**  
-   - Human and Rasterast evaluation ensures ethical allocation  
-   - AI assists by simulating flows and detecting bottlenecks
-
----
-
-## 3. Vector and Network Model
-
-- Resource distribution can be represented as **multi-dimensional flow vectors**:
-
-\[
-R_{i}(t, x) = f(P_i, W_i, EthicalConstraints)
-\]
-
-- Enables simulation of:  
-  - Individual consumption  
-  - Societal circulation  
-  - Environmental sustainability
-
-- Supports **integration with Hebûn (Being) and Zanabûn (Knowledge)**
-
----
-
-## 4. Simulation-ready Properties
-
-- **Dynamic**: reacts to changes in resource production and societal needs  
-- **Ethically bounded**: AI ensures flows remain within moral constraints  
-- **Scalable**: can model local, regional, or global economies
-
----
-
-## 5. Key Concept
-
-> Mabûn is not perfect balance; it is **dynamic circulation**, reflecting ethical, ontological, and ecological realities.
-
----
-
-## Keywords
-
-Mabûn, Economic Circulation, Flow, Zanistarast, Hebûn, Zanabûn, Ethical Economy, Simulation, Resource Distribution
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

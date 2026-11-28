@@ -1,42 +1,9 @@
-# 🤖 Mabun AI Layer  
+# Tarihsel kamu sürümü
 
-## Purpose  
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-AI acts as:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/models/mabun-ai.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-> Circulation analyzer and optimizer
-
----
-
-## وظائف (Functions)  
-
-- detect bottlenecks  
-- predict shortages  
-- optimize distribution  
-- monitor ethical imbalance  
-
----
-
-## Data Inputs  
-
-- production rates  
-- consumption patterns  
-- geographic distribution  
-- temporal variation  
-
----
-
-## Output  
-
-- dynamic resource allocation  
-- risk alerts  
-- system adjustments  
-
----
-
-## Principle  
-
-AI does not control the system.
-
-> It assists human ethical decision-making.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

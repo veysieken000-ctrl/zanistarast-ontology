@@ -1,66 +1,9 @@
-# ⚙️ Mabun System Model  
+# Tarihsel kamu sürümü
 
-## Core Idea  
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Mabun operates through **circulation networks**, not static markets.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/models/mabun-system.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
----
-
-## 1. Resource Flow Layers  
-
-- production  
-- processing  
-- distribution  
-- access  
-
----
-
-## 2. Public Access Transition  
-
-Goal:
-
-> Gradual transition to free public infrastructure
-
-Steps:
-
-1. hybrid system  
-2. reduced pricing  
-3. fully public access  
-
----
-
-## 3. Dedicated Production Financing  
-
-Each sector funds a public domain:
-
-- agriculture → education  
-- energy → infrastructure  
-- logistics → healthcare  
-
----
-
-## 4. Flow Optimization  
-
-System must minimize:
-
-- redundant transactions  
-- artificial pricing  
-- non-productive circulation  
-
----
-
-## 5. Ethical Correction  
-
-Mechanisms:
-
-- redistribution systems  
-- social balancing structures  
-
----
-
-## Conclusion  
-
-Mabun system is not market-based, but:
-
-> Flow-based and ethically regulated.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.
